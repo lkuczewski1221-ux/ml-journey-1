@@ -104,6 +104,25 @@ Ten plik pomaga nam pamiętać na czym skończyliśmy, szczególnie przy długic
 
 ---
 
+## 2026-12-14 - Opisy Dnia 4 dopasowane do rozwiązań
+
+**Co zrobiliśmy:**
+- Zostawiliśmy kod zadań. Zmieniliśmy tylko opisy, żeby mówiły to samo co rozwiązania w `day04_loops_and_conditions.py`:
+  - przykład while: odjąć 0.12, dopóki `loss > 0.28`
+  - zadanie 2: 11 dokładności od 0.65 do 1.0 i linia „Wynik ML:”
+  - zadanie 4: `range(1, 15)`, loss = `1.3 / epoka`, próg `0.11`, wypis każdej epoki i najmniejszego loss
+- README oznacza Dzień 4 jako ukończony, bez uwag o rozjeździe opisu i kodu.
+
+**Aktualny stan:**
+- Dni 1–4 ukończone, opisy Dnia 4 zgodne z kodem
+- Powtórka dni 1–4 czeka na rozwiązania
+- Dzień 5 jest w folderze, zadań nie ruszamy przed powtórką
+
+**Następny krok:**
+- Rozwiązać `python_fundamentals/review_01_dni_1_4.py`
+
+---
+
 ## Szablon wpisu na przyszłość
 
 ```

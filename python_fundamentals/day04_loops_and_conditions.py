@@ -126,8 +126,9 @@ print()
 # ------------------------------------------
 print("=== ZADANIE 2: Pętla for ===")
 print("""
-Stwórz listę `dokladnosci` z 5 wartościami (np. 0.65, 0.72, 0.81, 0.85, 0.89)
-Użyj pętli for, żeby dla każdej wartości wypisać:
+Stwórz listę `dokladnosci` z 11 wartościami:
+0.65, 0.72, 0.81, 0.85, 0.89, 0.92, 0.95, 0.97, 0.98, 0.99, 1.0
+Wypisz "Wynik ML:", a potem w pętli for dla każdej wartości:
 "Epoka X: accuracy = Y"
 (gdzie X to numer epoki zaczynając od 0)
 Twój kod poniżej:
@@ -149,7 +150,7 @@ print()
 print("=== 3. PĘTLA WHILE ===\n")
 
 # Podstawowa pętla while
-print("Odejmujemy 0.2 od loss aż zejdzie poniżej 0.3:")
+print("Odejmujemy 0.12 od loss, dopóki loss > 0.28:")
 loss = 0.9
 krok = 0
 
@@ -211,10 +212,11 @@ print(f"\nWykonano {epoka} epok.\n")
 print("=== ZADANIE 4: Warunki + Pętle (mały projekt) ===")
 print("""
 Stwórz prosty symulator treningu:
-- Użyj pętli for po range(1, 11)  (10 epok)
-- W każdej epoce oblicz "loss" jako 1.0 / epoka (zaokrąglone do 4 miejsc)
-- Jeśli loss < 0.15 → wypisz "Wczesne zatrzymanie na epoce X" i przerwij pętlę (użyj break)
-- Na końcu wypisz listę wszystkich zebranych strat
+- Użyj pętli for po range(1, 15)
+- W każdej epoce oblicz "loss" jako 1.3 / epoka (zaokrąglone do 4 miejsc)
+- Wypisz "Epoka X: loss = Y"
+- Jeśli loss < 0.11 → wypisz "Wczesne zatrzymanie na epoce X" i przerwij pętlę (użyj break)
+- Na końcu wypisz listę zebranych strat oraz najmniejszy loss
 Twój kod poniżej:
 """)
 
