@@ -78,6 +78,32 @@ Ten plik pomaga nam pamiętać na czym skończyliśmy, szczególnie przy długic
 
 ---
 
+## 2026-12-14 - Sprawdzenie Dnia 4 w folderze Downloads
+
+**Gdzie pracujemy:** `/Users/l1221/Downloads/ml-journey-1` (repo na `main`, commit `m6`). Rozwiązań z Dnia 4 nie nadpisujemy.
+
+**Co zrobiliśmy:**
+- Uruchomiliśmy `python_fundamentals/day04_loops_and_conditions.py` i porównaliśmy zadania z poleceniem w pliku.
+- Do tego folderu doszły pliki z sesji: `python_fundamentals/day05_functions.py` i `python_fundamentals/review_01_dni_1_4.py`.
+
+**Wynik Dnia 4:**
+- Zadanie 1 — dobrze. `0.08 < 0.1` i `15 < 20`, więc „Trening można zakończyć wcześniej”.
+- Zadanie 2 — pętla `for` + `enumerate` i format linii są dobre. Lista ma 11 wartości (0.65 … 1.0), a polecenie prosiło o 5.
+- Zadanie 3 — dobrze. Po 7 epokach loss = 0.1992, wypis „Wykonano 7 epok.”
+- Zadanie 4 — konstrukcja (`for`, dopisanie do listy, `break`) jest dobra. Liczby nie są z polecenia: `range(1, 15)` zamiast `range(1, 11)`, `1.3 / epoka` zamiast `1.0 / epoka`, próg `0.11` zamiast `0.15`. Stop wychodzi na epoce 12.
+- W przykładzie pętli while nagłówek mówi „odejmujemy 0.2 aż poniżej 0.3”, a kod odejmuje 0.12 i kręci się, dopóki `loss > 0.28`.
+
+**Aktualny stan:**
+- Dni 1–3 ukończone
+- Dzień 4 sprawdzony, zadanie 4 do poprawki, jeśli ma iść dokładnie według polecenia
+- Powtórka dni 1–4 czeka na rozwiązania w `review_01_dni_1_4.py`
+- Dzień 5 jest w folderze, zadań nie ruszamy przed powtórką
+
+**Następny krok:**
+- Rozwiązać 8 zadań powtórki, potem „sprawdź”
+
+---
+
 ## Szablon wpisu na przyszłość
 
 ```

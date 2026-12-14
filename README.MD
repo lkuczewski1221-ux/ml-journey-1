@@ -2,10 +2,10 @@
 
 ## 🔥 Aktualny status (czytaj to przy każdej nowej sesji)
 
-**Ostatnia duża sesja:** Ukończenie Dnia 3 – Struktury Danych (wszystkie 4 zadania)  
-**Aktualnie pracujemy nad:** **Dzień 4 – Pętle i Warunki**  
-**Plik z ćwiczeniami:** `python_fundamentals/day04_loops_and_conditions.py`  
-**Stan:** Dzień 4 w toku 📝
+**Ostatnia duża sesja:** Sprawdzenie Dnia 4 w `~/Downloads/ml-journey-1` (2026-12-14)  
+**Aktualnie pracujemy nad:** **Powtórka dni 1–4** (Dzień 5 stoi, aż powtórka będzie sprawdzona)  
+**Plik z ćwiczeniami:** `python_fundamentals/review_01_dni_1_4.py`  
+**Stan:** 8 zadań do samodzielnego rozwiązania 📝
 
 ### Jak szybko wrócić do kontekstu (nawet przy długim czacie)
 1. Przeczytaj tę sekcję na górze README
@@ -27,7 +27,10 @@ ml-journey-1/
 ├── python_fundamentals/          ← Tu robimy solidne podstawy
 │   ├── day01_introduction.py
 │   ├── day02_variables_operators.py
-│   └── day03_data_structures.py
+│   ├── day03_data_structures.py
+│   ├── day04_loops_and_conditions.py
+│   ├── day05_functions.py
+│   └── review_01_dni_1_4.py
 ├── mini_projects/                ← Małe praktyczne projekty
 │   └── calculator.py
 ├── experiments/                  ← Eksperymenty i rzeczy zaawansowane (na później)
@@ -59,13 +62,15 @@ ml-journey-1/
 - 📄 Plik: `python_fundamentals/day03_data_structures.py` (wszystkie zadania rozwiązane)
 
 ### Dzień 4 - Pętle i Warunki
-- 📝 **W toku** — Instrukcje warunkowe (if, elif, else)
-- 📝 **W toku** — Pętle for (iteracja po danych)
-- 📝 **W toku** — Pętle while
+- ✅ Zadanie 1 (if + and) — zgodne z poleceniem
+- ✅ Zadanie 3 (while, stop przy loss < 0.2) — zgodne, 7 epok
+- ⚠️ Zadanie 2 — pętla i `enumerate` dobre; lista ma 11 wartości, polecenie prosiło o 5
+- ⚠️ Zadanie 4 — jest `for`, `append` i `break`, ale liczby inne niż w poleceniu (`range(1, 15)`, `1.3 / epoka`, próg `0.11`)
 - 📄 Plik: `python_fundamentals/day04_loops_and_conditions.py`
 
 ### Dzień 5 - Funkcje
-- 📝 Planowane
+- 📝 Plik założony, przykłady gotowe, zadania puste — ruszamy po powtórce
+- 📄 Plik: `python_fundamentals/day05_functions.py`
 
 ### Dzień 6 - Projekt 1
 - 📝 Planowane
