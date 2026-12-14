@@ -68,9 +68,13 @@ epoka = 15
 max_epok = 20
 loss = 0.08
 
-# Wpisz swój kod tutaj
+print("Wynik ML:")
+if loss < 0.1 and epoka < max_epok:
+    print("Trening można zakończyć wcześniej")
+else:
+    print("Kontynuujemy trening")
 
-print()
+
 
 # ------------------------------------------
 # 2. PĘTLA FOR
@@ -130,10 +134,12 @@ Twój kod poniżej:
 """)
 
 # Twój kod tutaj:
+print("Wynik ML:")
+dokladnosci = [0.65, 0.72, 0.81, 0.85, 0.89, 0.92, 0.95, 0.97, 0.98, 0.99, 1.0]
 
-dokladnosci = [0.65, 0.72, 0.81, 0.85, 0.89]
+for epoka, accuracy in enumerate(dokladnosci):
+    print(f"Epoka {epoka}: accuracy = {accuracy}")
 
-# Wpisz swój kod tutaj
 
 print()
 
@@ -147,8 +153,8 @@ print("Odejmujemy 0.2 od loss aż zejdzie poniżej 0.3:")
 loss = 0.9
 krok = 0
 
-while loss > 0.3:
-    loss = round(loss - 0.2, 2)
+while loss > 0.28:
+    loss = round(loss - 0.12, 5)  # symulacja spadku
     krok += 1
     print(f"Krok {krok}: loss = {loss}")
 
@@ -192,8 +198,12 @@ epoka = 0
 max_epok = 8
 
 # Wpisz swój kod tutaj
+while loss >= 0.2 and epoka < max_epok:
+    epoka += 1
+    loss = round(loss * 0.8, 4)
+    print(f"Epoka {epoka}: loss = {loss}")
 
-print()
+print(f"\nWykonano {epoka} epok.\n")
 
 # ------------------------------------------
 # ZADANIE 4 - POŁĄCZONE (warunki + pętle)
@@ -213,8 +223,17 @@ Twój kod poniżej:
 zebrane_straty = []
 
 # Wpisz swój kod tutaj
+for epoka in range(1, 15):
+    loss = round(1.3 / epoka, 4)
+    zebrane_straty.append(loss)
+    print(f"Epoka {epoka}: loss = {loss}")
+    
+    if loss < 0.11:
+        print(f"Wczesne zatrzymanie na epoce {epoka}")
+        break
 
-print()
+print(f"Zebrane straty: {zebrane_straty}")
+print("Najlepszy loss:", min(zebrane_straty))
 
 # ============================================
 # PODSUMOWANIE DNIA 4
